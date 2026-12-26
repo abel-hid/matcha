@@ -1,0 +1,2 @@
+# Real secrets stay on your machine. Copy example.env to .env and fill it in.
+.env
